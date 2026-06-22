@@ -4,6 +4,9 @@
   },
   "fusion": {
     "type": "connecting",
-    "layout": "horizontal"
+    "layout": "horizontal",
+    "connections": {
+      "type": "is_same_block"
+    }
   }
 }

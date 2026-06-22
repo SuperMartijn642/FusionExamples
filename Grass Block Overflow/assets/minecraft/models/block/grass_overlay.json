@@ -1,23 +1,7 @@
 {
-  "loader": "fusion:model",
-  "type": "connecting",
   "textures": {
     "top": "minecraft:block/overflowing_grass"
   },
-  "connections": [
-    {
-      "type": "and",
-      "predicates": [
-        {
-          "type": "match_block",
-          "block": "grass_block"
-        },
-        {
-          "type": "is_face_visible"
-        }
-      ]
-    }
-  ],
   "elements": [
     {
       "from": [ 0, 0, 0 ],

@@ -1,6 +1,9 @@
 {
   "fusion": {
     "type": "connecting",
-    "layout": "compact"
+    "layout": "compact",
+    "connections": {
+      "type": "is_same_block"
+    }
   }
 }

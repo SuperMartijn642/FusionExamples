@@ -3,7 +3,7 @@
     "minecraft:diamond_ore",
     "minecraft:deepslate_diamond_ore"
   ],
-  "append": [
+  "append_models": [
     "minecraft:block/diamond_ore_overlay"
   ]
 }

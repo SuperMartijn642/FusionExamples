@@ -1,1 +1,1 @@
-Here we create a block model modifier which adds the `block/grass_overlay` to the gravel, dirt, and sand blocks.
+Here we create a block model modifier that adds the `block/grass_overlay` model to the gravel, dirt, and sand blocks.

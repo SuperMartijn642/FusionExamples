@@ -4,7 +4,7 @@
     "dirt",
     "sand"
   ],
-  "append": [
+  "append_models": [
     "minecraft:block/grass_overlay"
   ]
 }

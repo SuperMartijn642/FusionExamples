@@ -3,6 +3,20 @@
     "type": "connecting",
     "layout": "overlay",
     "render_type": "cutout",
-    "tinting": "biome_grass"
+    "tinting": "biome_grass",
+    "connections": [
+      {
+        "type": "and",
+        "predicates": [
+          {
+            "type": "match_block",
+            "block": "grass_block"
+          },
+          {
+            "type": "is_face_visible"
+          }
+        ]
+      }
+    ]
   }
 }

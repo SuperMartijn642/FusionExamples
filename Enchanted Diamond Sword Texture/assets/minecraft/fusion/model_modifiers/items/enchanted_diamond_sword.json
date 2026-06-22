@@ -2,7 +2,7 @@
   "targets": [
     "minecraft:diamond_sword"
   ],
-  "models": [
+  "default_model_overwrites": [
     {
       "model": "minecraft:item/fiery_diamond_sword",
       "conditions": [
