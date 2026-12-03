@@ -1,11 +1,13 @@
 {
     "pack": {
-        "description": "Taiga cow texture example",
+        "description": "Optional Fusion integration example",
         "pack_format": 15,
-        "supported_formats": [0, 1000]
+        "supported_formats": [15, 64],
+        "min_format": 15,
+        "max_format": 1000
     },
     "fusion": {
-        "min_version": "1.3.0",
+        "minimum_version": "1.3.0",
         "overrides_folder": "fusion-overwrites"
     }
 }
