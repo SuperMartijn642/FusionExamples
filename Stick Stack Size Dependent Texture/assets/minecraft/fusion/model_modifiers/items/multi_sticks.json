@@ -2,7 +2,7 @@
   "targets": [
     "minecraft:stick"
   ],
-  "default_model_overwrites": [
+  "default_model_overrides": [
     {
       "model": "minecraft:item/three_sticks",
       "conditions": [
